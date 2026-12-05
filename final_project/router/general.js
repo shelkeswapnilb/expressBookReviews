@@ -77,6 +77,7 @@ public_users.get('/author/:author', async function (req, res) {
       .filter((isbn) => allBooks[isbn].author.toLowerCase() === requestedAuthor)
       .map((isbn) => ({
         isbn,
+        author: allBooks[isbn].author,
         title: allBooks[isbn].title,
         reviews: allBooks[isbn].reviews,
       }));
@@ -110,6 +111,7 @@ public_users.get('/title/:title', async function (req, res) {
       .filter((isbn) => allBooks[isbn].title.toLowerCase() === requestedTitle)
       .map((isbn) => ({
         isbn,
+        title: allBooks[isbn].title,
         author: allBooks[isbn].author,
         reviews: allBooks[isbn].reviews,
       }));

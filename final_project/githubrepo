@@ -1,2 +1,2 @@
-curl -s https://api.github.com/repos/shelkeswapnilb/expressBookReviews | node -e "const d=JSON.parse(require('fs').readFileSync(0,'utf8'));console.log(JSON.stringify(d.parent.full_name));"
+curl -s https://api.github.com/repos/shelkeswapnilb/expressBookReviews | jq '.parent.full_name'
 "ibm-developer-skills-network/expressBookReviews"

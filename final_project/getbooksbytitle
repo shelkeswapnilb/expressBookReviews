@@ -3,6 +3,7 @@ curl -s http://localhost:5000/title/Things%20Fall%20Apart
     "booksbytitle": [
         {
             "isbn": "1",
+            "title": "Things Fall Apart",
             "author": "Chinua Achebe",
             "reviews": {}
         }
