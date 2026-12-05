@@ -1,0 +1,2 @@
+curl -s -b cookies.txt -X PUT "http://localhost:5000/customer/auth/review/1?review=An%20extraordinary%20classic%20novel"
+{"message":"The review for the book with ISBN 1 has been added/updated.","reviews":{"bookreviewer1":"An extraordinary classic novel"}}
